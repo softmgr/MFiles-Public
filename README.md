@@ -28,7 +28,7 @@
 | :--- | :--- | :--- |
 | **Windows 电脑** | `MFiles-Windows-x64-*.exe` | 绿色单文件免安装，双击运行后会在右下角系统托盘显示图标。 |
 | **Android 手机** | `MFiles-universal-*.apk` | 通用安装包，下载后直接安装即可。 |
-| **iPhone / iPad** | `MFiles-iOS-Unsigned-*.ipa` | 为未签名安装包，需使用 **SideStore**、**AltStore**、**BariStore**、**TrollStore（巨魔）** 或 **LiveContainer** 安装使用。 |
+| **iPhone / iPad** | `MFiles-Unsigned-*.ipa` | 为未签名安装包，需使用 **SideStore**、**AltStore**、**BariStore**、**TrollStore（巨魔）** 或 **LiveContainer** 安装使用。 |
 
 ---
 
