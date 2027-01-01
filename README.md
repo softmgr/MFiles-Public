@@ -29,7 +29,7 @@
 | **Windows 电脑** | `MFiles-x64-*.exe` | 绿色单文件免安装，双击运行后会在右下角系统托盘显示图标。 |
 | **Windows 扩展（可选）** | `MFilesShell64.dll`<br>`MFilesShell64.msix` | Windows Shell 扩展组件。与主程序放在同一目录下，在设置窗口开启 **「资源管理器右键菜单」** 后即可使用。 |
 | **Android 手机 / 平板 / 电视盒子** | `MFiles-universal-*.apk` | 通用安装包（兼容 arm64-v8a / armeabi-v7a 新旧设备），下载后直接安装即可。 |
-| **iPhone / iPad** | `MFiles-Unsigned-*.ipa` | 为未签名安装包，需使用 **SideStore**、**AltStore**、**BariStore**、**TrollStore（巨魔）** 或 **LiveContainer** 安装使用。 |
+| **iPhone / iPad** | `MFiles-Unsigned-*.ipa` | 未签名安装包，支持 **Apple ID 签名**（如 SideStore、AltStore、BariStore、SideKite）或 **证书签名**，也可通过 **TrollStore（巨魔）**、**LiveContainer** 安装使用。 |
 
 ---
 
